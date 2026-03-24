@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "title": "DII Sustainability — Circular Economy",
+    "description": "Exploring the circular flow of materials from industry through processing to consumers."
+  },
+  "scene": {
+    "designWidth": 1440,
+    "designHeight": 787,
+    "backgroundColor": "#070e1d",
+    "circles": {
+      "industry": { "cx": 214, "cy": 394, "r": 87, "label": "Industry", "strokeColor": "#D9D9D9" },
+      "processing": { "cx": 720, "cy": 394, "r": 264, "label": "Processing", "strokeColor": "#00FFA3" },
+      "consumer": { "cx": 1227, "cy": 394, "r": 87, "label": "Consumer", "strokeColor": "#FFFFFF" }
+    },
+    "paths": {
+      "lowerArc": "M592.205 0.5C592.205 167.337 245.716 267.798 0.5 267.798",
+      "upperArc": "M593 260.817C593 115.504 246.216 1 1 1",
+      "centralCircle": "M267.5 1C414.695 1 534 118.984 534 264.5C534 410.016 414.695 528 267.5 528C120.305 528 1 410.016 1 264.5C1 118.984 120.305 1 267.5 1Z",
+      "rightPath": "M508.5 1C348.5 1 311.5 351 1 351"
+    },
+    "gradients": {
+      "upperArc": {
+        "stops": [
+          { "offset": "0.25", "color": "#FFFFFF" },
+          { "offset": "0.6", "color": "#00FFA3" }
+        ]
+      },
+      "rightPath": {
+        "stops": [
+          { "offset": "0.25", "color": "#FFFFFF" },
+          { "offset": "0.6", "color": "#00FFA3" }
+        ]
+      }
+    }
+  },
+  "dots": {
+    "spawnInterval": 2.8,
+    "colors": {
+      "start": [255, 255, 255],
+      "end": [0, 255, 163]
+    },
+    "bezierPaths": {
+      "A": [127, 394, 127, 558, 473, 657, 720, 658],
+      "B_REV": [720, 130, 474, 130, 127, 246, 127, 394],
+      "C": [720, 658, 1031, 658, 1068, 308, 1227, 308]
+    },
+    "durations": {
+      "A": 5.0,
+      "OG_IND": 6.0,
+      "OG_CON": 12.0,
+      "B_REV": 5.0,
+      "OI": 4.0,
+      "C": 4.6,
+      "OC": 4.0
+    }
+  },
+  "sections": [
+    {
+      "id": "rendering",
+      "icon": "rendering",
+      "title": "Rendering",
+      "body": "Breaking down animal by-products into their fats and proteins through heat and separation.",
+      "cta": { "label": "Learn more", "href": "#rendering" }
+    },
+    {
+      "id": "cooking-oil",
+      "icon": "cookingOil",
+      "title": "Used cooking oil refinement",
+      "body": "Collected cooking oil is processed and refined separately, preparing it as a clean feedstock for renewable fuel production.",
+      "cta": { "label": "Learn more", "href": "#cooking-oil" }
+    },
+    {
+      "id": "anaerobic",
+      "icon": "anaerobic",
+      "title": "Anaerobic digestion",
+      "body": "Organic food waste and wastewater are converted into biogas through biological decomposition, producing renewable natural gas, renewable electricity, and nutrient-rich fertiliser as a by-product.",
+      "cta": { "label": "Learn more", "href": "#anaerobic" }
+    }
+  ],
+  "icons": {
+    "rendering": {
+      "viewBox": "0 0 70 60.8956",
+      "paths": [
+        { "d": "M46.9691 42.0202V28.7627L35.0373 22.1339L23.1055 28.7627V42.0202", "stroke": "#00FFA3", "strokeWidth": 2 },
+        { "d": "M0 49.0831H70", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M65 59.8956C66.3807 59.8956 67.5 58.7763 67.5 57.3956C67.5 56.0149 66.3807 54.8956 65 54.8956C63.6193 54.8956 62.5 56.0149 62.5 57.3956C62.5 58.7763 63.6193 59.8956 65 59.8956Z", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M50 59.8956C51.3807 59.8956 52.5 58.7763 52.5 57.3956C52.5 56.0149 51.3807 54.8956 50 54.8956C48.6193 54.8956 47.5 56.0149 47.5 57.3956C47.5 58.7763 48.6193 59.8956 50 59.8956Z", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M35 59.8956C36.3807 59.8956 37.5 58.7763 37.5 57.3956C37.5 56.0149 36.3807 54.8956 35 54.8956C33.6193 54.8956 32.5 56.0149 32.5 57.3956C32.5 58.7763 33.6193 59.8956 35 59.8956Z", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M20 59.8956C21.3807 59.8956 22.5 58.7763 22.5 57.3956C22.5 56.0149 21.3807 54.8956 20 54.8956C18.6193 54.8956 17.5 56.0149 17.5 57.3956C17.5 58.7763 18.6193 59.8956 20 59.8956Z", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M5 59.8956C6.38071 59.8956 7.5 58.7763 7.5 57.3956C7.5 56.0149 6.38071 54.8956 5 54.8956C3.61929 54.8956 2.5 56.0149 2.5 57.3956C2.5 58.7763 3.61929 59.8956 5 59.8956Z", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M35.0391 22.1341L35.0391 17.3721", "stroke": "#00FFA3", "strokeWidth": 2 },
+        { "d": "M24.2188 0.707107L31.4567 7.94507", "stroke": "#00FFA3", "strokeWidth": 2 },
+        { "d": "M35.0391 17.3721C38.0162 17.3721 40.4297 14.9587 40.4297 11.9815C40.4297 9.00436 38.0162 6.5909 35.0391 6.5909C32.0619 6.5909 29.6484 9.00436 29.6484 11.9815C29.6484 14.9587 32.0619 17.3721 35.0391 17.3721Z", "stroke": "#00FFA3", "strokeWidth": 2 }
+      ]
+    },
+    "cookingOil": {
+      "viewBox": "0 0 60.9758 59.2373",
+      "paths": [
+        { "d": "M7.48438 58.2375V11C7.48438 5.475 11.9594 1 17.4844 1H32.4844C38.0094 1 42.4844 5.475 42.4844 11V58.2375", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M42.6133 21.0376C48.1383 21.0376 49.9758 25.4251 49.9758 30.9376V45.9376C49.9758 48.7001 52.2133 50.9376 54.9758 50.9376C57.7383 50.9376 59.9758 48.7001 59.9758 45.9376V10.95C59.9758 8.18755 57.7383 6.17505 54.9758 6.17505", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M54.9844 18.4502H59.9844", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M46.4492 58.2373H3.51172", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M52.425 58.2373H0", "stroke": "#FFFFFF", "strokeWidth": 2, "strokeLinejoin": "round" },
+        { "d": "M25.7852 30.9629L25.7852 38.4629", "stroke": "#00FFA3", "strokeWidth": 2 },
+        { "d": "M21.25 27.875C21.25 21.9 25.75 20.375 25.75 20.375C25.75 20.375 30.25 21.9125 30.25 27.875C30.25 33.8375 25.75 35.375 25.75 35.375C25.75 35.375 21.25 33.8625 21.25 27.875Z", "stroke": "#00FFA3", "strokeWidth": 2 }
+      ]
+    },
+    "anaerobic": {
+      "viewBox": "0 0 33.1111 42.2363",
+      "paths": [
+        { "d": "M32.1111 25.0731C32.1111 42.0899 16.5556 41.2291 16.5556 41.2291C16.5556 41.2291 1 42.0899 1 25.0731C1 11.4663 16.5556 1.23635 16.5556 1.23635C16.5556 1.23635 32.1111 13.7837 32.1111 25.0731Z", "stroke": "#FFFFFF", "strokeWidth": 2 },
+        { "d": "M20.5573 21.32C20.5573 22.7927 19.3634 23.9867 17.8907 23.9867C16.418 23.9867 15.224 22.7927 15.224 21.32C15.224 19.8473 16.418 18.6533 17.8907 18.6533C19.3634 18.6533 20.5573 19.8473 20.5573 21.32Z", "stroke": "#FFFFFF", "strokeWidth": 2, "fill": "none" }
+      ],
+      "extras": {
+        "leaf": {
+          "viewBox": "0 0 15.3525 18.9254",
+          "paths": [
+            { "d": "M14.3525 11.177C14.3525 18.2817 7.67623 17.9223 7.67623 17.9223C7.67623 17.9223 1 18.2817 1 11.177C1 5.49598 7.67623 1.22485 7.67623 1.22485C7.67623 1.22485 14.3525 6.46355 14.3525 11.177Z", "stroke": "#00FFA3", "strokeWidth": 2 }
+          ]
+        }
+      }
+    },
+    "arrow": {
+      "viewBox": "0 0 20.4142 13.4142",
+      "paths": [
+        { "d": "M0 6.70711H19M19 6.70711L13 0.707107M19 6.70711L13 12.7071", "stroke": "#00FFA3", "strokeWidth": 2 }
+      ]
+    }
+  }
+}
