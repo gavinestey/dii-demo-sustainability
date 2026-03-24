@@ -24,7 +24,7 @@ export function BackgroundScene() {
           stroke="#D9D9D9"
           strokeDasharray="3 7"
           strokeLinecap="round"
-          transform="scale(1,-1) translate(0,-268.298)"
+          transform="translate(592.705,0) scale(-1,1)"
         />
       </svg>
 
@@ -41,7 +41,7 @@ export function BackgroundScene() {
           stroke="url(#grad-upper)"
           strokeLinecap="round"
           strokeWidth="2"
-          transform="scale(1,-1) translate(0,-261.817)"
+          transform="translate(594,0) scale(-1,1)"
         />
         <defs>
           <linearGradient
